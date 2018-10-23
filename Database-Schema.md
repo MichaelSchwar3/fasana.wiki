@@ -33,7 +33,6 @@
 | `id`              | integer   | not null, primary key          |
 | `project_id`      | integer   | not null, indexed, foreign key |
 | `user_id`         | integer   | indexed, foreign key           |
-| `section_id`      | integer   | indexed, foreign key           |
 | `prev_id`         | integer   | indexed, foreign key           |
 | `next_id`         | integer   | indexed, foreign key           |
 | `section`         | boolean   | not null                       |
@@ -48,6 +47,7 @@
 + `prev_id` references `tasks`
 + `next_id` references `tasks`
 + `section` default value set to `false`
++ Optional values - `user_id`, `section_id`, `next_id`, `prev_id`, `deadline`, `description`
 
 // Need to keep `prev_id` and `next_id` in order to keep track of list if task is deleted in the middle
 

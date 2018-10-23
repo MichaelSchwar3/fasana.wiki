@@ -6,4 +6,4 @@ Welcome to the Fasana wiki!
 + [Schema](Database-Schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
-+ [Backend routes](backend-routes)
++ [Backend routes](Backend-Routes)
